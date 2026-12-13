@@ -7,7 +7,7 @@
         email, ask, website, phone
 */
 window.LINKHUB = {
-  title: "Links", // browser tab title
+  title: "The Court of Yves",
 
   // Big clock at the top. Shows your local time and how far ahead/behind the visitor you are.
   // Remove this block to hide it.
@@ -17,6 +17,7 @@ window.LINKHUB = {
     {
       title: "Socials",
       links: [
+        { icon: "website", label: "Spaceten", url: "https://144.31.192.138/profile/yves" },
         { icon: "telegram",   label: "Telegram",   url: "https://t.me/kereil" },
         { icon: "instagram",  label: "Instagram",  url: "https://instagram.com/yvesidieburnme" },
         { icon: "tiktok",     label: "TikTok",     url: "https://tiktok.com/@vicomteyves" },
