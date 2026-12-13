@@ -26,43 +26,37 @@
     <audio loop preload="metadata" src="assets/morning.ogg"></audio>
   </header>
   <div class="salon">
-    <nav class="frame links" id="left" aria-label="Social profiles"></nav>
+    <nav class="frame links" id="left" aria-label="Social profiles"><i class="spray" aria-hidden="true"></i></nav>
     <section class="clock frame" aria-label="My local time">
       <div class="bouquet" aria-hidden="true"></div>
-      <div class="case">
-        <div class="pendulum"><i></i></div>
-        <svg id="dial" viewBox="-156 -156 312 312" aria-hidden="true">
-          <defs>
-            <linearGradient id="gold" x2=".85" y2="1">
-              <stop stop-color="#6c3104"/><stop offset=".14" stop-color="#fff3a5"/><stop offset=".29" stop-color="#a76418"/><stop offset=".46" stop-color="#ffe39a"/><stop offset=".62" stop-color="#83410b"/><stop offset=".82" stop-color="#fff0a1"/><stop offset="1" stop-color="#96540e"/>
-            </linearGradient>
-            <radialGradient id="enamel"><stop stop-color="white"/><stop offset=".84" stop-color="#fff9eb"/><stop offset=".97" stop-color="#e2c89b"/><stop offset="1" stop-color="#8f4b24"/></radialGradient>
-            <clipPath id="window"><circle cy="40" r="32"/></clipPath>
-          </defs>
-          <circle r="154" fill="url(#gold)" stroke="#74390c" stroke-width="2"/>
-          <circle r="146" stroke="#673711" stroke-width="8" fill="none"/>
-          <circle r="146" stroke="#ffdf83" stroke-width="5" stroke-dasharray=".1 7.05" stroke-linecap="round" fill="none"/>
-          <circle r="138" fill="url(#enamel)" stroke="#fff1bc" stroke-width="2"/>
-          <circle r="124" stroke="#aa773c" fill="none"/>
-          <circle r="82" stroke="url(#gold)" stroke-width="3" fill="none"/>
-          <circle r="77" stroke="#c1985a" stroke-dasharray="1 3" fill="none"/>
+
+      <svg class="case" viewBox="120 90 730 1610" aria-hidden="true">
+        <defs>
+          <clipPath id="lyre">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M473 113L486 193 541 134 520 215 580 172 546 239 604 228 557 268 626 285 549 300 616 337Q692 395 611 450Q646 507 614 552Q645 594 622 624Q641 661 623 676Q648 787 750 817C754 870 817 939 776 1086Q732 1250 597 1283Q645 1302 610 1336L595 1340Q598 1409 685 1423L700 1437Q726 1444 726 1454Q809 1467 805 1508L805 1549Q837 1612 810 1629L751 1630L522 1632Q529 1680 480 1680Q432 1680 442 1631L163 1628Q146 1596 170 1555L171 1508Q170 1467 247 1455L272 1434Q360 1418 360 1339Q324 1317 358 1283C180 1210 129 1012 213 818Q311 783 327 680Q311 653 333 622Q296 591 333 553Q300 512 334 450Q250 377 357 329L404 307 309 291 389 269 333 228 405 241 364 181 434 218 405 139 459 199Z"/>
+          </clipPath>
+          <radialGradient id="porcelain"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#e6f0f3"/></radialGradient>
+        </defs>
+        <image href="assets/lyre.jpg" width="960" height="1792" clip-path="url(#lyre)"/>
+        <g transform="translate(473 1010)">
+          <circle r="143" fill="url(#porcelain)" stroke="#b6954f" stroke-width="2"/>
           <g id="hours"></g>
-          <text y="-30" class="engraved">Yves</text>
-          <circle cy="40" r="34" fill="#331b13" stroke="url(#gold)" stroke-width="5"/>
-          <g id="works" clip-path="url(#window)"></g>
-          <g class="hand" id="hour"><path d="M0 19L-5 0 -3-40Q-17-51 0-80Q17-51 3-40L5 0Z M0-46Q-8-52 0-65Q8-52 0-46" fill-rule="evenodd"/></g>
-          <g class="hand" id="minute"><path d="M0 22L-4 0 -2-74Q-12-85 0-115Q12-85 2-74L4 0Z M0-81Q-6-88 0-99Q6-88 0-81" fill-rule="evenodd"/></g>
-          <g id="second" stroke="#a01233" stroke-width="1.7" fill="none"><path d="M0-122V27"/><circle cy="33" r="6"/></g>
-          <circle r="9" fill="url(#gold)" stroke="#633310"/><circle r="4" fill="#860e30"/>
-        </svg>
+          <text y="61" class="signature">Kinable</text>
+          <g id="hour"><path d="M0 16L-5 0 -3-42Q-14-57 0-84Q14-57 3-42L5 0Z M0-49Q-6-58 0-70Q6-58 0-49" fill-rule="evenodd"/></g>
+          <g id="minute"><path d="M0 18L-4 0 -2-74Q-10-88 0-120Q10-88 2-74L4 0Z M0-82Q-5-89 0-104Q5-89 0-82" fill-rule="evenodd"/></g>
+          <g id="second" stroke="#8f1634" stroke-width="3"><path d="M0 -133V34"/></g>
+          <circle r="10" fill="#b88736" stroke="#6b3c18" stroke-width="2"/><circle r="4" fill="#fff1bc"/>
+        </g>
+      </svg>
+      <div class="inscription">
+        <p class="local"><time></time> <span></span></p>
+        <p class="date"></p>
+        <p class="offset"></p>
       </div>
-      <p class="date"></p>
-      <p class="local"><time></time> · <span></span></p>
-      <p class="offset"></p>
     </section>
-    <nav class="frame links" id="right" aria-label="Other profiles and contact"></nav>
+    <nav class="frame links" id="right" aria-label="Other profiles and contact"><i class="spray" aria-hidden="true"></i></nav>
   </div>
-  <section class="frame gallery">
+  <section class="frame gallery"><i class="spray" aria-hidden="true"></i>
     <h2>❧ The Royal Gallery ❧</h2>
     <div class="art">
       <a href="https://commons.wikimedia.org/wiki/File:Madame_de_Pompadour.jpg"><span><img loading="lazy" src="assets/pom.jpg" alt="Madame de Pompadour by François Boucher"></span>Pompadour</a>
@@ -70,7 +64,7 @@
       <a href="https://commons.wikimedia.org/wiki/File:The_Swing_(P430).jpg"><span><img loading="lazy" src="assets/swing.jpg" alt="The Swing by Jean-Honoré Fragonard"></span>The Swing</a>
     </div>
   </section>
-  <footer><span id="copyright"></span> · Hall of Mirrors by <a href="https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg">Myrabella / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · Cropped and shaded
-    <br><a href="https://commons.wikimedia.org/wiki/File:Clara-Pope_camellia-plate.jpg">Camellias by Clara Pope</a> · <a href="https://www.metmuseum.org/art/collection/search/209073">The Met</a> · <a href="https://commons.wikimedia.org/wiki/File:Musopen_-_Morning.ogg">Musopen Symphony Orchestra</a></footer>
+  <footer><span id="copyright"></span><details><summary>Art &amp; music credits</summary>Hall of Mirrors by <a href="https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg">Myrabella / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · Cropped and shaded
+    <br><a href="https://commons.wikimedia.org/wiki/File:Clara-Pope_camellia-plate.jpg">Camellias by Clara Pope</a> · <a href="https://www.metmuseum.org/art/collection/search/209073">The Met</a> · <a href="https://commons.wikimedia.org/wiki/File:Musopen_-_Morning.ogg">Musopen Symphony Orchestra</a><br><a href="https://commons.wikimedia.org/wiki/File:Dieudonn%C3%A9_Kinable_-_Mantel_Clock_in_the_Form_of_a_Lyre_-_Walters_58232.jpg">Lyre clock · Walters Art Museum</a> · Adapted with live hands · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Fan_MET_178894.jpg">Fan</a> · <a href="https://commons.wikimedia.org/wiki/File:Opera_Glasses_(France),_ca._1910_(CH_18676055).jpg">Opera glasses</a></details></footer>
 </main>
 </body></html>

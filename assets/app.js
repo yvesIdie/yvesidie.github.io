@@ -16,7 +16,9 @@ cfg.groups.forEach((group, index) => {
     const shape = glyph.s ? '<g fill="none" stroke="#965525" stroke-width="1.8" stroke-linecap="round">'+glyph.s+'</g>'
       : glyph.raw || '<path d="'+glyph.d+'"/>';
     link.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24">'+shape+'</svg>';
-    link.append(label);
+    const caption = document.createElement("span");
+    caption.textContent = label;
+    link.append(caption);
     panel.append(link);
     if (glyph.fit) {
       const box = link.querySelector("path").getBBox();
@@ -35,24 +37,11 @@ function installClock({timezone, label}) {
   const face = get("#hours");
   const roman = "XII I II III IV V VI VII VIII IX X XI".split(" ");
   for (let i=0; i<60; i++) {
-    svg(face,"path",{d:i%5?"M0 -131v5":"M0 -134v10",transform:"rotate("+6*i+")",stroke:"#532918","stroke-width":i%5?1:2.4});
+    svg(face,"path",{d:i%5?"M0 -131v5":"M0 -134v10",transform:"rotate("+6*i+")",stroke:"#532918","stroke-width":i%5?1.8:3.2});
     if (i%5===0) {
       const t = i*Math.PI/30;
-      svg(face,"text",{x:103*Math.sin(t),y:8-103*Math.cos(t)}).textContent=roman[i/5];
+      svg(face,"text",{x:103*Math.sin(t),y:10-103*Math.cos(t)}).textContent=roman[i/5];
     }
-  }
-  // Opposite rotations, equal tooth pitch and equal tangential velocity.
-  for (const [x,y,teeth,reverse] of [[-13,38,18,false],[17,38,12,true],[8,60,12,false]]) {
-    const pivot=svg(get("#works"),"g",{transform:"translate("+x+" "+y+")"});
-    const wheel=svg(pivot,"g",{class:"wheel",fill:"url(#gold)"});
-    wheel.style.animationDuration=teeth+"s";
-    wheel.style.animationDirection=reverse?"reverse":"normal";
-    for(let i=0;i<teeth;i++) {
-      svg(wheel,"rect",{x:-1.55,y:-teeth-1.6,width:3.1,height:4,rx:.5,transform:"rotate("+(i+.25)*360/teeth+")"});
-    }
-    svg(wheel,"circle",{r:teeth-3,stroke:"url(#gold)","stroke-width":4,fill:"none"});
-    for(let i=0;i<3;i++) svg(wheel,"rect",{x:-1,y:3-teeth,width:2,height:2*teeth-6,transform:"rotate("+60*i+")"});
-    svg(wheel,"circle",{r:4}); svg(wheel,"circle",{r:1.6,fill:"#422015"});
   }
   const clock = new Intl.DateTimeFormat("en-GB",{timeZone:timezone,hourCycle:"h23",hour:"2-digit",minute:"2-digit",second:"2-digit"});
   const calendar = new Intl.DateTimeFormat("en-GB",{timeZone:timezone,weekday:"long",day:"numeric",month:"long"});

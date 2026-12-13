@@ -10,3 +10,9 @@ The SVG clock uses Europe/Moscow and the visitor's time zone. The audio button c
 - [Camellias by Clara Pope](https://commons.wikimedia.org/wiki/File:Clara-Pope_camellia-plate.jpg), [Pompadour](https://commons.wikimedia.org/wiki/File:Madame_de_Pompadour.jpg), [Versailles](https://commons.wikimedia.org/wiki/File:Chateau_de_Versailles_1668_Pierre_Patel.jpg), [The Swing](https://commons.wikimedia.org/wiki/File:The_Swing_(P430).jpg).
 - The Met Open Access, [pendant](https://commons.wikimedia.org/wiki/File:Pendant_MET_sf32_100_301.jpg), [Louis XIV style](https://commons.wikimedia.org/wiki/File:Louis_XIV_style_frame_MET_SF-1975-1-2350.jpg), [Louis XV style](https://commons.wikimedia.org/wiki/File:19th_century_copy_of_Louis_XV_style_frame_MET_SF-1975-1-2357.jpg), [cartouche](https://www.metmuseum.org/art/collection/search/209073). Frames are toned in CSS.
 - [Gold ornament](https://freesvg.org/img/antique-frame-195-gold-no-bg.png) via FreeSVG (CC0). Pinyon Script and Great Vibes (OFL, see licenses in assets). Brand icons via Simple Icons (CC0).
+
+## Clock and objects
+
+The live clock uses the [Walters Art Museum photograph of Dieudonné Kinable’s lyre clock](https://commons.wikimedia.org/wiki/File:Dieudonn%C3%A9_Kinable_-_Mantel_Clock_in_the_Form_of_a_Lyre_-_Walters_58232.jpg). The photograph and clock adaptation (clipped case, overlaid face and working hands) are licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The time is computed in the configured time zone.
+
+[Painted fan, The Met](https://commons.wikimedia.org/wiki/File:Fan_MET_178894.jpg) and [French opera glasses, Cooper Hewitt](https://commons.wikimedia.org/wiki/File:Opera_Glasses_(France),_ca._1910_(CH_18676055).jpg) via Wikimedia Commons. Cormorant Garamond Italic is distributed under the SIL Open Font License in assets/Cormorant-OFL.txt.
