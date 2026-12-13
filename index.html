@@ -30,13 +30,20 @@
     <section class="clock frame" aria-label="My local time">
       <div class="bouquet" aria-hidden="true"></div>
 
-      <svg class="case" viewBox="120 90 730 1610" aria-hidden="true">
+      <div class="inscription">
+        <p class="local"><time></time> <span></span></p>
+        <p class="date"></p>
+        <p class="offset"></p>
+      </div>
+      <svg class="case" preserveAspectRatio="xMidYMax meet" viewBox="120 90 730 1610" aria-hidden="true">
         <defs>
           <clipPath id="lyre">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M473 113L486 193 541 134 520 215 580 172 546 239 604 228 557 268 626 285 549 300 616 337Q692 395 611 450Q646 507 614 552Q645 594 622 624Q641 661 623 676Q648 787 750 817C754 870 817 939 776 1086Q732 1250 597 1283Q645 1302 610 1336L595 1340Q598 1409 685 1423L700 1437Q726 1444 726 1454Q809 1467 805 1508L805 1549Q837 1612 810 1629L751 1630L522 1632Q529 1680 480 1680Q432 1680 442 1631L163 1628Q146 1596 170 1555L171 1508Q170 1467 247 1455L272 1434Q360 1418 360 1339Q324 1317 358 1283C180 1210 129 1012 213 818Q311 783 327 680Q311 653 333 622Q296 591 333 553Q300 512 334 450Q250 377 357 329L404 307 309 291 389 269 333 228 405 241 364 181 434 218 405 139 459 199Z"/>
           </clipPath>
           <radialGradient id="porcelain"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#e6f0f3"/></radialGradient>
+          <radialGradient id="contact-shadow"><stop stop-color="#361608" stop-opacity=".85"/><stop offset="1" stop-color="#542b13" stop-opacity="0"/></radialGradient>
         </defs>
+        <ellipse cx="488" cy="1647" rx="361" ry="53" fill="url(#contact-shadow)"/>
         <image href="assets/lyre.jpg" width="960" height="1792" clip-path="url(#lyre)"/>
         <g transform="translate(473 1010)">
           <circle r="143" fill="url(#porcelain)" stroke="#b6954f" stroke-width="2"/>
@@ -48,11 +55,6 @@
           <circle r="10" fill="#b88736" stroke="#6b3c18" stroke-width="2"/><circle r="4" fill="#fff1bc"/>
         </g>
       </svg>
-      <div class="inscription">
-        <p class="local"><time></time> <span></span></p>
-        <p class="date"></p>
-        <p class="offset"></p>
-      </div>
     </section>
     <nav class="frame links" id="right" aria-label="Other profiles and contact"><i class="spray" aria-hidden="true"></i></nav>
   </div>
@@ -65,6 +67,6 @@
     </div>
   </section>
   <footer><span id="copyright"></span><details><summary>Art &amp; music credits</summary>Hall of Mirrors by <a href="https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg">Myrabella / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · Cropped and shaded
-    <br><a href="https://commons.wikimedia.org/wiki/File:Clara-Pope_camellia-plate.jpg">Camellias by Clara Pope</a> · <a href="https://www.metmuseum.org/art/collection/search/209073">The Met</a> · <a href="https://commons.wikimedia.org/wiki/File:Musopen_-_Morning.ogg">Musopen Symphony Orchestra</a><br><a href="https://commons.wikimedia.org/wiki/File:Dieudonn%C3%A9_Kinable_-_Mantel_Clock_in_the_Form_of_a_Lyre_-_Walters_58232.jpg">Lyre clock · Walters Art Museum</a> · Adapted with live hands · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Fan_MET_178894.jpg">Fan</a> · <a href="https://commons.wikimedia.org/wiki/File:Opera_Glasses_(France),_ca._1910_(CH_18676055).jpg">Opera glasses</a></details></footer>
+    <br><a href="https://commons.wikimedia.org/wiki/File:Clara-Pope_camellia-plate.jpg">Camellias by Clara Pope</a> · <a href="https://www.metmuseum.org/art/collection/search/209073">The Met</a> · <a href="https://commons.wikimedia.org/wiki/File:Musopen_-_Morning.ogg">Musopen Symphony Orchestra</a><br><a href="https://commons.wikimedia.org/wiki/File:Dieudonn%C3%A9_Kinable_-_Mantel_Clock_in_the_Form_of_a_Lyre_-_Walters_58232.jpg">Lyre clock · Walters Art Museum</a> · Adapted with live hands · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Fan_MET_178894.jpg">Fan</a> · <a href="https://commons.wikimedia.org/wiki/File:Parure-_tiara,_necklace,_and_brooch_MET_DP158012.jpg">Cameo tiara</a><br>Camellias · <a href="https://www.clevelandart.org/art/1955.456">No. 171</a> · <a href="https://www.clevelandart.org/art/1955.457">No. 194</a> · <a href="https://commons.wikimedia.org/wiki/File:BotMag-0096-0042-Camellia_japonica.jpg">Botanical Magazine</a> · <a href="https://commons.wikimedia.org/wiki/File:The_American_Flora._Vol._1,_1855_-_pl._13_Camellia_japonica_(6021772629).jpg">The American Flora</a></details></footer>
 </main>
 </body></html>

@@ -39,7 +39,9 @@ h2{font-size:clamp(36px,4vw,47px);line-height:1.16;text-shadow:0 1px 5px white,0
 footer{margin:46px auto 0;text-align:center;font-size:19px;background:radial-gradient(ellipse,#fff9f5,transparent 74%);text-shadow:0 0 5px white}
 @font-face{font-family:Chamber;src:url(cormorant.ttf);font-weight:600;font-style:italic;font-display:swap}
 .hall{isolation:auto}
-.clock{padding:10px 12px 20px}
+.clock{padding:13px 12px 0;justify-content:space-between}
+.clock::before{content:"";position:absolute;inset:auto 0 0;height:6.5%;z-index:-1;background:linear-gradient(#c99c69 0,#f6dab6 6%,#ffeed9 17%,#e9bf99 68%,#af784d 76%,#ffe4ad 81%,#9f5f31 88%,#784326);box-shadow:0 -4px 12px #82542f20}
+.clock .case{margin-top:auto;flex-shrink:0;position:relative;bottom:2px}
 .case{width:100%;height:clamp(355px,35vw,426px);display:block;filter:drop-shadow(0 5px 5px #53230345)}
 .case text{text-anchor:middle;fill:#16223c;font:30px Georgia,serif}
 .case .signature{font:29px Palace,cursive}
@@ -57,7 +59,6 @@ footer{margin:46px auto 0;text-align:center;font-size:19px;background:radial-gra
 .links svg g[stroke]{stroke:#26345b}
 .links svg g[style]{filter:sepia(1) saturate(1.7) brightness(.77)}
 .links:before{content:"";display:block;width:min(90%,215px);height:110px;margin:0 auto 6px;background:url(fan.jpg) center/100% auto no-repeat;mix-blend-mode:multiply;filter:sepia(.52) contrast(1.13) brightness(1.04);mask:radial-gradient(ellipse 66% 64%,#000 60%,transparent)}
-#right:before{background-image:url(opera.jpg);background-size:120% auto;height:92px;filter:contrast(1.1) brightness(1.08);transform:rotate(-8deg)}
 .links,.clock,.gallery{--flowers:clamp(104px,11vw,150px)}
 .links:after,.gallery:after,.clock:after{pointer-events:none}
 .bouquet,.spray{position:absolute;inset:0;pointer-events:none;z-index:-1;mix-blend-mode:multiply;background:none}
@@ -65,13 +66,10 @@ footer{margin:46px auto 0;text-align:center;font-size:19px;background:radial-gra
 .links .spray{background-position:left top,right bottom;opacity:.87}
 .gallery .spray{--flowers:170px}
 footer{line-height:1.5}
-@media(min-width:1200px){
- body::before,body::after{content:"";position:fixed;inset:0 auto 0 0;width:min(360px,calc((100vw - 1120px)/2));background:var(--rose) center/100% auto repeat-y;filter:brightness(1.25);mix-blend-mode:multiply;mask:linear-gradient(to right,#000,transparent);pointer-events:none;z-index:-1}
- body::after{left:auto;right:0;transform:scaleX(-1)}
-}
+
 @media(max-width:900px){
  .salon{grid-template-columns:repeat(2,minmax(0,1fr));gap:50px 45px}
- .clock{grid-column:1/-1;grid-row:1;display:grid;grid-template-columns:45% 55%;align-items:center}
+ .clock{grid-column:1/-1;grid-row:1;display:flex;align-items:center}
  .case{height:320px}
  .clock .bouquet{--flowers:180px}
 }
@@ -100,23 +98,24 @@ footer{line-height:1.5}
  .art img{position:absolute;inset:0}
  .gallery{padding:15px}
  .gallery h2{font-size:29px}
- .gallery .spray{--flowers:85px}
+ .gallery .spray::before{top:29px;left:2px;width:13%}.gallery h2{font-size:clamp(22px,6.6vw,29px)}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#second{display:none}}
 
-.links .spray::after{width:24%;opacity:.48;bottom:15%}
-.bouquet::before,.bouquet::after,.spray::before,.spray::after{
- content:"";position:absolute;width:var(--flowers);aspect-ratio:500/650;
- background:var(--rose) center/cover no-repeat;filter:brightness(1.22) saturate(1.06);
- mask:radial-gradient(ellipse closest-side,#000 61%,transparent 100%)
+
+.bouquet::before,.bouquet::after,.spray::before{
+ content:"";position:absolute;width:var(--flowers);aspect-ratio:4/5;
+ background:center/contain no-repeat;filter:brightness(1.17);
+ mask:radial-gradient(ellipse closest-side,#000 63%,transparent 100%)
 }
-.bouquet::before,.spray::before{top:0;left:0}
-.bouquet::after,.spray::after{right:0;bottom:0;transform:scaleX(-1)}
-.spray::before,.spray::after{opacity:.63;width:min(38%,125px)}
-.bouquet::after{bottom:13%}
-.gallery .spray::before,.gallery .spray::after{width:min(20%,145px)}
+.bouquet::before{left:0;bottom:10%;width:min(44%,175px);background-image:url(american-flora.jpg);transform:rotate(-8deg)}
+.bouquet::after{right:0;top:24%;width:min(42%,165px);background-image:var(--rose)}
+#left .spray::before{bottom:10%;right:0;width:min(31%,118px);background-image:url(camellia-171.jpg);filter:brightness(1.36)}
+#right .spray::before{right:0;bottom:37%;width:min(35%,127px);background-image:url(camellia-194.jpg);filter:brightness(1.03) contrast(1.02)}
+.gallery .spray::before{left:1%;top:0;width:min(17%,120px);background-image:url(japonica.jpg);opacity:.8}
 .links{justify-content:flex-start}
 .links:before,#right:before{height:clamp(98px,10vw,119px);flex:none;mask:radial-gradient(ellipse 66% 64%,#000 62%,transparent)}
+#right:before{background:url(diadem.jpg) center 19.5%/auto 376% no-repeat;filter:brightness(1.27) contrast(1.15);clip-path:inset(5% 0 8%);mask:none}
 #left a{flex-grow:1;max-height:68px}
 #right a{flex-grow:1;max-height:62px}
 .links a{width:min(100%,193px)}
@@ -127,5 +126,7 @@ summary{cursor:pointer;list-style-position:inside}
  .clock .bouquet{--flowers:min(45%,154px)}
  .links:before,#right:before{height:96px}
  .links a{width:min(100%,178px)}
- .links .spray:before{opacity:.45}
+ .links .spray:before{opacity:.8}
+ .bouquet::before{bottom:12%}
+ .bouquet::after{top:29%}
 }
